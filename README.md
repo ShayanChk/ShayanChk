@@ -3,7 +3,8 @@
 ### 🛡️ Aspiring SOC Analyst | IT Support Specialist | Toronto
 
 I'm an IT Support Specialist at **Lumenus Community Services**, where I monitor and respond to endpoint incidents (phishing, suspicious installs) using **Trend Micro XDR**.
-I'm working toward a **SOC Analyst** role. I build home labs where I attack, log and detect real techniques, then write up what I find.
+
+I build home labs where I attack, log and detect real techniques, then write up what I find.
 
 My background in **data analysis** (Python, SQL) helps me dig through logs and spot patterns.
 
