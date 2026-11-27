@@ -1,6 +1,6 @@
 # Hi, I'm Shayan 👋
 
-### 🛡️ Aspiring SOC Analyst | IT Support Specialist | Toronto
+### 🛡️ SOC Analyst | IT Support Specialist
 
 I'm an IT Support Specialist at **Lumenus Community Services**, where I monitor and respond to endpoint incidents (phishing, suspicious installs) using **Trend Micro XDR**.
 
