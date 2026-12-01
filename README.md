@@ -2,12 +2,9 @@
 
 ### 🛡️ SOC Analyst | IT Support Specialist
 
-I'm an IT Support Specialist at **Lumenus Community Services**, where I monitor and respond to endpoint incidents (phishing, suspicious installs) using **Trend Micro XDR**.
+Endpoint incident response and threat detection are at the core of my work at Lumenus, where I investigate and resolve 20–25 endpoint security incidents a month in Trend Micro XDR, from phishing emails and suspicious software installs to impossible-travel logins, taking each from first alert to containment.
 
-I build home labs where I attack, log and detect real techniques, then write up what I find.
-
-My background in **data analysis** (Python, SQL) helps me dig through logs and spot patterns.
-
+As a **data analyst** at Lumenus, I helped merge five databases into one system using Python scripts to clean and reformat the data, version control to track changes, and validation at every stage to finish with no data loss. Automated Weeks-long manual cleanup with Python, cutting it to days, while handling confidential client records in SQL, Excel, and Power BI.
 ---
 
 ### 🔐 Certifications
