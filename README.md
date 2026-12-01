@@ -1,6 +1,6 @@
 # Hi, I'm Shayan 👋
 
-### 🛡️ SOC Analyst | IT Support Specialist
+### 🛡️ IT Support Specialist | Security Operations
 
 As an IT Support Specialist at Lumenus, I focus on endpoint incident response and threat detection, investigating and resolving 20–25 security incidents a month in Trend Micro XDR, from phishing emails and suspicious software installs to impossible-travel logins, and taking each from first alert to containment.
 
