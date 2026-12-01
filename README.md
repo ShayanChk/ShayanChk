@@ -12,13 +12,13 @@ As a **data analyst** at Lumenus, I helped merge five databases into one system 
 `CompTIA Security+` · `CompTIA Network+` · `CompTIA A+` · `Microsoft AZ-900`
 
 ### 🧰 Tools & Skills
-- **SIEM / Detection:** Splunk (SPL, alerts), Sysmon, Windows Event Logs
-- **EDR / XDR:** Trend Micro XDR
-- **Networking:** OPNsense, VLANs, firewall rules, Pi-hole DNS filtering
-- **Identity:** Active Directory, Group Policy
-- **Offense (lab only):** Kali Linux, password spray, Kerberoasting
-- **Scripting:** Python, PowerShell, SQL
-- **Frameworks:** MITRE ATT&CK
+- **SIEM & Detection:** SIEM Monitoring (Splunk), Detection Rule Writing (Splunk SPL), Alert Configuration, Sysmon & Windows Event Log Analysis
+- **Endpoint Security:** Endpoint Detection & Response (Trend Micro XDR), Incident Triage & Containment
+- **Network Security:** Firewall Configuration (OPNsense), Network Segmentation (VLANs), Firewall Rule Management, DNS Filtering (Pi-hole)
+- **Identity & Access:** Active Directory Security, Group Policy Management
+- **Adversary Emulation:** Kali Linux, Password Spraying, Kerberoasting
+- **Scripting & Automation:** Python, PowerShell, SQL
+- **Frameworks:** MITRE ATT&CK Mapping
 
 ---
 
