@@ -28,7 +28,7 @@ As a **data analyst** at Lumenus, I helped merge five databases into one system 
 |---|---|
 | 🤖 [AI Triage + Prompt Injection](https://github.com/ShayanChk/AI-triage-prompt-injection) | AI assistant that triages Splunk alerts, hardened against prompt injection hidden in log fields |
 | 🏰 [AD Attack Detection Lab](https://github.com/ShayanChk/AD-attack-detection-lab) | Attacking a weakened Active Directory and detecting it in Splunk |
-| 🏠 [Home Network Lab](https://github.com/ShayanChk/home-lab) | My home network built like a small business: AD, OPNsense firewall, VLAN segmentation, Pi-hole |
+| 🏠 [Home Network Lab](https://github.com/ShayanChk/home-lab) | Home network built like a small business: AD, OPNsense firewall, VLAN segmentation, Pi-hole |
 
 ---
 
